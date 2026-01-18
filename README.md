@@ -1,1 +1,1 @@
-# my_python
+# dru_syntax
